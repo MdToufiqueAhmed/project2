@@ -1,2 +1,2 @@
 # Sample
-this is the project2 code
+this is the project2 code.
